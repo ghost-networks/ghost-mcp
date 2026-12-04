@@ -3,7 +3,7 @@
   "name": "net.gh-o/ghost-mcp",
   "title": "Ghost Networks",
   "description": "Private, programmable networking for the AI age: manage networks, devices, hubs and VPN.",
-  "version": "0.41.0",
+  "version": "0.42.0",
   "websiteUrl": "https://gh-o.net",
   "repository": {
     "url": "https://github.com/ghost-networks/ghost-mcp",
@@ -12,8 +12,8 @@
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/ghost-networks/ghost-mcp/releases/download/v0.41.0/ghost-mcp-macos-v0.41.0.mcpb",
-      "fileSha256": "f06eee257bd76015775ffffaf4adf407a5df08459510504dde96ecf656f59b28",
+      "identifier": "https://github.com/ghost-networks/ghost-mcp/releases/download/v0.42.0/ghost-mcp-macos-v0.42.0.mcpb",
+      "fileSha256": "37a4babf334e11253c55299e8b4d5222b72f2deab56a099f4562c58c8dd64430",
       "transport": {
         "type": "stdio"
       },
@@ -28,8 +28,8 @@
     },
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/ghost-networks/ghost-mcp/releases/download/v0.41.0/ghost-mcp-linux-x64-v0.41.0.mcpb",
-      "fileSha256": "00cd7d2bd4e5cdf18252a85e727e77310536ca45b3adb1a8013b98dd1aac9b31",
+      "identifier": "https://github.com/ghost-networks/ghost-mcp/releases/download/v0.42.0/ghost-mcp-linux-x64-v0.42.0.mcpb",
+      "fileSha256": "d6fe1e061a585bd9c9e3a3c7c8cf335fa13a29cf19979d67da830d18fc2e2820",
       "transport": {
         "type": "stdio"
       },
@@ -44,8 +44,8 @@
     },
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/ghost-networks/ghost-mcp/releases/download/v0.41.0/ghost-mcp-linux-arm64-v0.41.0.mcpb",
-      "fileSha256": "283eb5c83ee59068c51152b6391954948340e3645a0669097728afd0a7214d18",
+      "identifier": "https://github.com/ghost-networks/ghost-mcp/releases/download/v0.42.0/ghost-mcp-linux-arm64-v0.42.0.mcpb",
+      "fileSha256": "f2671241d05952224a3e494e031211e7507f818ec63a73b8cdde57d09e984586",
       "transport": {
         "type": "stdio"
       },
@@ -60,8 +60,8 @@
     },
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/ghost-networks/ghost-mcp/releases/download/v0.41.0/ghost-mcp-windows-x64-v0.41.0.mcpb",
-      "fileSha256": "7189b58d48200fbf90ea4d98ba74b23d62ff99e4832b6d990a7786d423e6642a",
+      "identifier": "https://github.com/ghost-networks/ghost-mcp/releases/download/v0.42.0/ghost-mcp-windows-x64-v0.42.0.mcpb",
+      "fileSha256": "f0fd41a53ae1fd610224b005b8d1202d3df32e35c42989b98018171475972eff",
       "transport": {
         "type": "stdio"
       },
